@@ -1,0 +1,26 @@
+{
+  "case_id": "case01_margaret",
+  "patient": {
+    "first_name": "Margaret", "age": 72,
+    "conditions": ["atrial fibrillation", "heart failure", "chronic kidney disease stage 3"],
+    "allergies": [], "egfr": 48
+  },
+  "discharge_notes": "Admitted with worsening shortness of breath and leg swelling (heart failure flare) and new atrial fibrillation. Diuresed 4 kg. Started on anticoagulation. Metoprolol and furosemide doses increased. Spironolactone and low-dose aspirin added by the cardiology team.",
+  "home_medications": [
+    {"name": "Lisinopril", "dose": "10 mg", "frequency": "once daily"},
+    {"name": "Advil (ibuprofen)", "dose": "400 mg", "frequency": "as needed for knee pain"},
+    {"name": "Lopressor (metoprolol)", "dose": "25 mg", "frequency": "twice daily"},
+    {"name": "Zocor (simvastatin)", "dose": "40 mg", "frequency": "once daily at bedtime"},
+    {"name": "Lasix (furosemide)", "dose": "20 mg", "frequency": "once daily"}
+  ],
+  "discharge_medications": [
+    {"name": "Warfarin", "dose": "5 mg", "frequency": "once daily"},
+    {"name": "Lisinopril", "dose": "10 mg", "frequency": "once daily"},
+    {"name": "Metoprolol", "dose": "50 mg", "frequency": "twice daily"},
+    {"name": "Furosemide", "dose": "40 mg", "frequency": "once daily"},
+    {"name": "Simvastatin", "dose": "40 mg", "frequency": "once daily at bedtime"},
+    {"name": "Spironolactone", "dose": "25 mg", "frequency": "once daily"},
+    {"name": "Aspirin", "dose": "81 mg", "frequency": "once daily"}
+  ],
+  "follow_ups": ["Cardiology clinic in 1 week", "INR check in 3 days"]
+}

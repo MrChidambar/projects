@@ -1,0 +1,318 @@
+{
+  "mode": "rules",
+  "guard_notes": [],
+  "reconciliation": {
+    "new": [
+      {
+        "key": "amoxicillin",
+        "name": "Amoxicillin",
+        "dose": "500 mg",
+        "frequency": "three times daily for 7 days"
+      },
+      {
+        "key": "omeprazole",
+        "name": "Omeprazole",
+        "dose": "20 mg",
+        "frequency": "once daily"
+      },
+      {
+        "key": "glimepiride",
+        "name": "Glimepiride",
+        "dose": "2 mg",
+        "frequency": "once daily"
+      }
+    ],
+    "continued": [
+      {
+        "key": "metformin",
+        "name": "Metformin",
+        "dose": "1000 mg",
+        "frequency": "twice daily"
+      },
+      {
+        "key": "amlodipine",
+        "name": "Amlodipine",
+        "dose": "10 mg",
+        "frequency": "once daily"
+      },
+      {
+        "key": "simvastatin",
+        "name": "Simvastatin",
+        "dose": "40 mg",
+        "frequency": "once daily at bedtime"
+      }
+    ],
+    "changed": [],
+    "missing_from_discharge": [],
+    "counts": {
+      "new": 3,
+      "changed": 0,
+      "continued": 3,
+      "missing_from_discharge": 0
+    }
+  },
+  "interactions": {
+    "findings": [
+      {
+        "type": "interaction",
+        "drugs": [
+          "amlodipine",
+          "simvastatin"
+        ],
+        "severity": "major",
+        "effect": "Amlodipine raises simvastatin levels. Higher muscle-damage risk, and simvastatin is usually capped at 20 mg with it.",
+        "mechanism": "Coadministration with amlodipine may significantly increase the plasma concentrations of simvastatin and its active metabolite, simvastatin acid, and potentiate the risk of statin-induced myopathy.",
+        "advice": "Ask whether the simvastatin dose or choice of statin should change.",
+        "sources": [
+          "curated",
+          "DDInter 2.0"
+        ],
+        "involves_unresolved_home_med": false,
+        "question": "I was prescribed both Amlodipine and Simvastatin. Is that combination intended, and how will I be monitored?"
+      },
+      {
+        "type": "interaction",
+        "drugs": [
+          "glimepiride",
+          "metformin"
+        ],
+        "severity": "moderate",
+        "effect": "Coadministration of metformin with an insulin secretagogue (e.g., sulfonylurea, meglitinide) or insulin may potentiate the risk of hypoglycemia.",
+        "mechanism": "Coadministration of metformin with an insulin secretagogue (e.g., sulfonylurea, meglitinide) or insulin may potentiate the risk of hypoglycemia.",
+        "advice": "Mention it to your pharmacist. Monitoring or a dose change may be needed.",
+        "sources": [
+          "DDInter 2.0"
+        ],
+        "involves_unresolved_home_med": false,
+        "question": "I was prescribed both Metformin and Glimepiride. Is that combination intended, and how will I be monitored?"
+      },
+      {
+        "type": "interaction",
+        "drugs": [
+          "omeprazole",
+          "simvastatin"
+        ],
+        "severity": "moderate",
+        "effect": "A case report suggests that coadministration with esomeprazole may increase the plasma concentrations of atorvastatin and the associated risk of myopathy.",
+        "mechanism": "A case report suggests that coadministration with esomeprazole may increase the plasma concentrations of atorvastatin and the associated risk of myopathy.",
+        "advice": "Mention it to your pharmacist. Monitoring or a dose change may be needed.",
+        "sources": [
+          "DDInter 2.0"
+        ],
+        "involves_unresolved_home_med": false,
+        "question": "I was prescribed both Simvastatin and Omeprazole. Is that combination intended, and how will I be monitored?"
+      },
+      {
+        "type": "interaction",
+        "drugs": [
+          "glimepiride",
+          "omeprazole"
+        ],
+        "severity": "minor",
+        "effect": "Some benzimidazole proton pump inhibitors may increase sulfonylurea concentrations, and hypoglycemic effects may be increased. The mechanism may be inhibition of CYP450 2C19 and/or 3A4 hepatic metabolism. The clinical significance of this interaction is unknown.",
+        "mechanism": "Some benzimidazole proton pump inhibitors may increase sulfonylurea concentrations, and hypoglycemic effects may be increased. The mechanism may be inhibition of CYP450 2C19 and/or 3A4 hepatic metabolism. The clinical significance of this interaction is unknown.",
+        "advice": "Usually manageable. Just be aware of it.",
+        "sources": [
+          "DDInter 2.0"
+        ],
+        "involves_unresolved_home_med": false,
+        "question": "I was prescribed both Omeprazole and Glimepiride. Is that combination intended, and how will I be monitored?"
+      }
+    ],
+    "checked_medicines": [
+      "amoxicillin",
+      "metformin",
+      "amlodipine",
+      "simvastatin",
+      "omeprazole",
+      "glimepiride"
+    ],
+    "pairs_examined": 15
+  },
+  "allergies": {
+    "findings": [
+      {
+        "type": "allergy",
+        "severity": "major",
+        "drugs": [
+          "amoxicillin"
+        ],
+        "allergy": "penicillin",
+        "effect": "Recorded allergy to 'penicillin', and Amoxicillin is on the list.",
+        "advice": "Do not start this one until the prescriber or pharmacist confirms it is safe.",
+        "question": "My chart says I'm allergic to penicillin. Is Amoxicillin really safe for me?"
+      }
+    ],
+    "allergies_on_file": [
+      "penicillin"
+    ]
+  },
+  "risks": {
+    "findings": [
+      {
+        "type": "patient_risk",
+        "severity": "major",
+        "title": "Metformin with very low kidney function",
+        "effect": "eGFR is 28. Metformin is generally not recommended below 30 because of a rare but serious acid build-up.",
+        "advice": "",
+        "question": "My kidney number (eGFR) is 28. Is metformin still right for me?",
+        "drugs": []
+      },
+      {
+        "type": "drug_condition",
+        "severity": "moderate",
+        "drugs": [
+          "amoxicillin"
+        ],
+        "title": "Amoxicillin with diabetes mellitus",
+        "effect": "High urine concentrations of ampicillin may result in false-positive reactions when testing for the presence of glucose in urine using Clinitest\u00ae, Benedict's Solution or Fehling's Solution.",
+        "advice": "",
+        "sources": [
+          "DDInter 2.0"
+        ],
+        "question": "Because of my diabetes mellitus, is Amoxicillin still the right choice for me?"
+      },
+      {
+        "type": "drug_condition",
+        "severity": "moderate",
+        "drugs": [
+          "amoxicillin"
+        ],
+        "title": "Amoxicillin with kidney diseases",
+        "effect": "Most beta-lactam antibiotics are eliminated by the kidney as unchanged drug and, in some cases, also as metabolites. The serum concentrations of beta-lactam antibiotics and their metabolites may be increased and the half-lives prolonged in patients with impaired renal function.",
+        "advice": "",
+        "sources": [
+          "DDInter 2.0"
+        ],
+        "question": "Because of my kidney diseases, is Amoxicillin still the right choice for me?"
+      }
+    ]
+  },
+  "schedule": {
+    "daily": [
+      {
+        "time": "08:00",
+        "medicines": [
+          {
+            "name": "Amoxicillin",
+            "dose": "500 mg",
+            "instruction": ""
+          },
+          {
+            "name": "Metformin",
+            "dose": "1000 mg",
+            "instruction": "with food"
+          },
+          {
+            "name": "Amlodipine",
+            "dose": "10 mg",
+            "instruction": ""
+          },
+          {
+            "name": "Omeprazole",
+            "dose": "20 mg",
+            "instruction": "on an empty stomach"
+          },
+          {
+            "name": "Glimepiride",
+            "dose": "2 mg",
+            "instruction": ""
+          }
+        ]
+      },
+      {
+        "time": "14:00",
+        "medicines": [
+          {
+            "name": "Amoxicillin",
+            "dose": "500 mg",
+            "instruction": ""
+          }
+        ]
+      },
+      {
+        "time": "20:00",
+        "medicines": [
+          {
+            "name": "Amoxicillin",
+            "dose": "500 mg",
+            "instruction": ""
+          },
+          {
+            "name": "Metformin",
+            "dose": "1000 mg",
+            "instruction": "with food"
+          }
+        ]
+      },
+      {
+        "time": "22:00",
+        "medicines": [
+          {
+            "name": "Simvastatin",
+            "dose": "40 mg",
+            "instruction": ""
+          }
+        ]
+      }
+    ],
+    "as_needed": [],
+    "weekly": []
+  },
+  "warning_signs": {
+    "emergency": [
+      "Chest pain or pressure",
+      "Trouble breathing while resting",
+      "Signs of a stroke: face drooping, arm weakness, slurred speech",
+      "Fainting or sudden confusion",
+      "Swollen lips, tongue or throat, or a spreading rash with trouble breathing",
+      "Confusion or unresponsiveness with very low or very high sugar",
+      "Severe headache with confusion or vision changes"
+    ],
+    "call_doctor": [
+      "Fever above 38 C (100.4 F)",
+      "Vomiting or diarrhea lasting more than a day (you may not be absorbing your medicines)",
+      "You cannot get or afford one of your medicines",
+      "Any side effect that worries you",
+      "Blood sugar below 70 mg/dL that does not come up after treating it",
+      "Blood sugar staying above 300 mg/dL",
+      "Extreme thirst with frequent urination",
+      "Passing much less urine than usual",
+      "New swelling in feet, ankles or face",
+      "Home readings repeatedly above the target your clinician gave you",
+      "Dizziness when standing",
+      "Unexplained muscle pain, weakness, or dark urine"
+    ]
+  },
+  "escalations": [
+    {
+      "reason": "Amoxicillin: Recorded allergy to 'penicillin', and Amoxicillin is on the list.",
+      "severity": "urgent",
+      "by": "agent"
+    },
+    {
+      "reason": "Amlodipine + Simvastatin: Amlodipine raises simvastatin levels. Higher muscle-damage risk, and simvastatin is usually capped at 20 mg with it.",
+      "severity": "urgent",
+      "by": "agent"
+    },
+    {
+      "reason": "Metformin with very low kidney function: eGFR is 28. Metformin is generally not recommended below 30 because of a rare but serious acid build-up.",
+      "severity": "urgent",
+      "by": "agent"
+    }
+  ],
+  "plan": {
+    "summary_plain": "Hi Rahul. You are going home with 6 medicines. That is 3 new, 3 you already took before. We found 3 important safety issues that your care team should look at before you start everything. They are listed at the top of this plan. Use the daily timetable to stay on track, and keep the warning-signs list somewhere easy to find.",
+    "questions_for_doctor": [
+      "My chart says I'm allergic to penicillin. Is Amoxicillin really safe for me?",
+      "I was prescribed both Amlodipine and Simvastatin. Is that combination intended, and how will I be monitored?",
+      "My kidney number (eGFR) is 28. Is metformin still right for me?",
+      "I was prescribed both Metformin and Glimepiride. Is that combination intended, and how will I be monitored?",
+      "I was prescribed both Simvastatin and Omeprazole. Is that combination intended, and how will I be monitored?",
+      "Because of my diabetes mellitus, is Amoxicillin still the right choice for me?",
+      "Because of my kidney diseases, is Amoxicillin still the right choice for me?",
+      "When is my first follow-up appointment, and which blood tests do I need before it?"
+    ],
+    "notes": ""
+  }
+}

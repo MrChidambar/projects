@@ -1,0 +1,19 @@
+{
+  "case_id": "case03_priya",
+  "patient": {
+    "first_name": "Priya", "age": 34,
+    "conditions": ["hypothyroidism"],
+    "allergies": [], "egfr": 105
+  },
+  "discharge_notes": "Admitted overnight with community-acquired pneumonia, improved on antibiotics. Heartburn from antibiotics treated with an antacid.",
+  "home_medications": [
+    {"name": "Synthroid", "dose": "75 mcg", "frequency": "once daily"}
+  ],
+  "discharge_medications": [
+    {"name": "Levothyroxine", "dose": "75 mcg", "frequency": "once daily"},
+    {"name": "Amoxicillin", "dose": "500 mg", "frequency": "three times daily for 5 days"},
+    {"name": "Tums (calcium carbonate)", "dose": "500 mg", "frequency": "once daily"},
+    {"name": "Tylenol", "dose": "500 mg", "frequency": "as needed for fever or pain"}
+  ],
+  "follow_ups": ["GP review in 1 week"]
+}

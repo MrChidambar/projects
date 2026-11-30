@@ -1,0 +1,20 @@
+[
+  {"a": "warfarin", "b": "class:nsaid", "severity": "major", "effect": "Much higher risk of serious bleeding.", "advice": "Usually avoided. Prescriber should confirm and suggest a safer pain option."},
+  {"a": "warfarin", "b": "class:antiplatelet", "severity": "major", "effect": "Two blood-thinning medicines together raise the bleeding risk.", "advice": "Sometimes intentional, but needs a clear plan and close monitoring."},
+  {"a": "warfarin", "b": "sertraline", "severity": "moderate", "effect": "Can increase bleeding risk.", "advice": "Watch for bruising or bleeding; INR may need closer checks."},
+  {"a": "warfarin", "b": "amoxicillin", "severity": "moderate", "effect": "Antibiotics can push INR higher and raise bleeding risk.", "advice": "Ask whether an extra INR check is needed during the course."},
+  {"a": "warfarin", "b": "acetaminophen", "severity": "minor", "effect": "Regular daily use can raise INR slightly.", "advice": "Occasional use is usually fine; tell the clinic if you use it daily."},
+  {"a": "apixaban", "b": "class:nsaid", "severity": "major", "effect": "Much higher risk of serious bleeding.", "advice": "Usually avoided. Ask for a safer pain option."},
+  {"a": "apixaban", "b": "class:antiplatelet", "severity": "major", "effect": "Two blood-thinning medicines together raise the bleeding risk.", "advice": "Sometimes intentional, but needs a clear plan and review date."},
+  {"a": "lisinopril", "b": "spironolactone", "severity": "major", "effect": "Both raise potassium. Too much potassium can disturb heart rhythm.", "advice": "Needs a potassium and kidney blood test soon after discharge."},
+  {"a": "lisinopril", "b": "potassium chloride", "severity": "major", "effect": "Both raise potassium. Too much potassium can disturb heart rhythm.", "advice": "Needs a potassium blood test soon after discharge."},
+  {"a": "lisinopril", "b": "class:nsaid", "severity": "moderate", "effect": "Can strain the kidneys and blunt the blood pressure effect.", "advice": "Ask about alternatives for pain relief."},
+  {"a": "furosemide", "b": "class:nsaid", "severity": "moderate", "effect": "Can reduce the water pill's effect and strain the kidneys.", "advice": "Ask about alternatives for pain relief."},
+  {"a": "simvastatin", "b": "amlodipine", "severity": "moderate", "effect": "Amlodipine raises simvastatin levels. Higher muscle-damage risk, and simvastatin is usually capped at 20 mg with it.", "advice": "Ask whether the simvastatin dose or choice of statin should change."},
+  {"a": "simvastatin", "b": "clarithromycin", "severity": "major", "effect": "Can raise simvastatin to dangerous levels, risking severe muscle damage.", "advice": "Usually the statin is paused or the antibiotic changed. Prescriber must decide."},
+  {"a": "sertraline", "b": "tramadol", "severity": "major", "effect": "Risk of serotonin syndrome (agitation, fever, tremor) and seizures.", "advice": "Ask for a different pain medicine or very close monitoring."},
+  {"a": "sertraline", "b": "class:nsaid", "severity": "moderate", "effect": "Together they raise the risk of stomach bleeding.", "advice": "Ask about alternatives or stomach protection."},
+  {"a": "clopidogrel", "b": "omeprazole", "severity": "moderate", "effect": "Omeprazole can weaken clopidogrel's effect.", "advice": "Ask whether a different stomach-acid medicine would be better."},
+  {"a": "levothyroxine", "b": "calcium carbonate", "severity": "moderate", "effect": "Calcium blocks thyroid pill absorption if taken close together.", "advice": "Keep at least 4 hours apart (CareLoop's schedule does this)."},
+  {"a": "ibuprofen", "b": "aspirin", "severity": "moderate", "effect": "Ibuprofen can interfere with aspirin's heart-protective effect and add to stomach risk.", "advice": "Ask which pain medicine is safest for you."}
+]

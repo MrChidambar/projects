@@ -1,0 +1,23 @@
+{
+  "case_id": "case02_rahul",
+  "patient": {
+    "first_name": "Rahul", "age": 58,
+    "conditions": ["type 2 diabetes", "hypertension", "chronic kidney disease stage 4"],
+    "allergies": ["penicillin"], "egfr": 28
+  },
+  "discharge_notes": "Admitted with a foot infection (cellulitis) and poorly controlled diabetes. IV antibiotics given. Discharged on oral antibiotics and usual diabetes and blood pressure medicines.",
+  "home_medications": [
+    {"name": "Metformin", "dose": "1000 mg", "frequency": "twice daily"},
+    {"name": "Amlodipine", "dose": "10 mg", "frequency": "once daily"},
+    {"name": "Simvastatin", "dose": "40 mg", "frequency": "once daily at bedtime"}
+  ],
+  "discharge_medications": [
+    {"name": "Amoxicillin", "dose": "500 mg", "frequency": "three times daily for 7 days"},
+    {"name": "Metformin", "dose": "1000 mg", "frequency": "twice daily"},
+    {"name": "Amlodipine", "dose": "10 mg", "frequency": "once daily"},
+    {"name": "Simvastatin", "dose": "40 mg", "frequency": "once daily at bedtime"},
+    {"name": "Omeprazole", "dose": "20 mg", "frequency": "once daily"},
+    {"name": "Glimepiride", "dose": "2 mg", "frequency": "once daily"}
+  ],
+  "follow_ups": ["Wound clinic in 5 days"]
+}

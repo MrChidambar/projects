@@ -1,0 +1,136 @@
+{
+  "cases": 653,
+  "total_medicine_lines": 7204,
+  "unrecognised_medicine_lines": 24,
+  "pairs_examined": 12788,
+  "findings": {
+    "major": 547,
+    "moderate": 3407,
+    "minor": 299
+  },
+  "cases_with_major": 288,
+  "cases_escalated": 288,
+  "cases_with_missing_home_med": 59,
+  "mean_discharge_meds": 5.85,
+  "mean_age": 64.4,
+  "mean_ms_per_case": 5.4,
+  "total_seconds": 3.6,
+  "injected_discrepancies": {
+    "omitted_detected": 68,
+    "omitted_total": 68,
+    "dose_detected": 43,
+    "dose_total": 43
+  },
+  "top_pairs": [
+    [
+      "Lisinopril + Nitroglycerin",
+      143
+    ],
+    [
+      "Hydrochlorothiazide + Lisinopril",
+      116
+    ],
+    [
+      "Hydrochlorothiazide + Metoprolol",
+      107
+    ],
+    [
+      "Amlodipine + Simvastatin",
+      96
+    ],
+    [
+      "Amlodipine + Metoprolol",
+      94
+    ],
+    [
+      "Amlodipine + Nitroglycerin",
+      86
+    ],
+    [
+      "Atorvastatin + Simvastatin",
+      84
+    ],
+    [
+      "Metoprolol + Naproxen",
+      74
+    ],
+    [
+      "Insulin Human + Metoprolol",
+      66
+    ],
+    [
+      "Insulin Human + Lisinopril",
+      65
+    ],
+    [
+      "Atorvastatin + Clopidogrel",
+      64
+    ],
+    [
+      "Clopidogrel + Naproxen",
+      63
+    ],
+    [
+      "Clopidogrel + Prasugrel",
+      56
+    ],
+    [
+      "Hydrochlorothiazide + Insulin Human",
+      49
+    ],
+    [
+      "Hydrocodone + Metoprolol",
+      48
+    ]
+  ],
+  "top_major_drugs": [
+    [
+      "Simvastatin",
+      153
+    ],
+    [
+      "Amlodipine",
+      96
+    ],
+    [
+      "Prasugrel",
+      83
+    ],
+    [
+      "Clopidogrel",
+      72
+    ],
+    [
+      "Hydrocodone",
+      47
+    ],
+    [
+      "Naproxen",
+      44
+    ],
+    [
+      "Oxycodone",
+      36
+    ],
+    [
+      "Metoprolol",
+      35
+    ],
+    [
+      "Warfarin",
+      29
+    ],
+    [
+      "Fentanyl",
+      24
+    ],
+    [
+      "Tramadol",
+      20
+    ],
+    [
+      "Codeine",
+      19
+    ]
+  ]
+}

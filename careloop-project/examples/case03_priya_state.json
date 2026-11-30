@@ -1,0 +1,153 @@
+{
+  "mode": "rules",
+  "guard_notes": [],
+  "reconciliation": {
+    "new": [
+      {
+        "key": "amoxicillin",
+        "name": "Amoxicillin",
+        "dose": "500 mg",
+        "frequency": "three times daily for 5 days"
+      },
+      {
+        "key": "calcium carbonate",
+        "name": "Calcium Carbonate",
+        "dose": "500 mg",
+        "frequency": "once daily"
+      },
+      {
+        "key": "acetaminophen",
+        "name": "Acetaminophen",
+        "dose": "500 mg",
+        "frequency": "as needed for fever or pain"
+      }
+    ],
+    "continued": [
+      {
+        "key": "levothyroxine",
+        "name": "Levothyroxine",
+        "dose": "75 mcg",
+        "frequency": "once daily"
+      }
+    ],
+    "changed": [],
+    "missing_from_discharge": [],
+    "counts": {
+      "new": 3,
+      "changed": 0,
+      "continued": 1,
+      "missing_from_discharge": 0
+    }
+  },
+  "interactions": {
+    "findings": [
+      {
+        "type": "interaction",
+        "drugs": [
+          "calcium carbonate",
+          "levothyroxine"
+        ],
+        "severity": "moderate",
+        "effect": "Calcium blocks thyroid pill absorption if taken close together.",
+        "mechanism": "INTERVAL: Concurrent administration of calcium-containing products may decrease the oral bioavailability of levothyroxine by one-third in some patients. Pharmacologic effects of levothyroxine may be reduced.",
+        "advice": "Keep at least 4 hours apart (CareLoop's schedule does this).",
+        "sources": [
+          "curated",
+          "DDInter 2.0"
+        ],
+        "involves_unresolved_home_med": false,
+        "question": "I was prescribed both Levothyroxine and Calcium Carbonate. Is that combination intended, and how will I be monitored?"
+      }
+    ],
+    "checked_medicines": [
+      "levothyroxine",
+      "amoxicillin",
+      "calcium carbonate",
+      "acetaminophen"
+    ],
+    "pairs_examined": 6
+  },
+  "allergies": {
+    "findings": [],
+    "allergies_on_file": []
+  },
+  "risks": {
+    "findings": []
+  },
+  "schedule": {
+    "daily": [
+      {
+        "time": "08:00",
+        "medicines": [
+          {
+            "name": "Levothyroxine",
+            "dose": "75 mcg",
+            "instruction": "on an empty stomach"
+          },
+          {
+            "name": "Amoxicillin",
+            "dose": "500 mg",
+            "instruction": ""
+          }
+        ]
+      },
+      {
+        "time": "14:00",
+        "medicines": [
+          {
+            "name": "Amoxicillin",
+            "dose": "500 mg",
+            "instruction": ""
+          }
+        ]
+      },
+      {
+        "time": "20:00",
+        "medicines": [
+          {
+            "name": "Amoxicillin",
+            "dose": "500 mg",
+            "instruction": ""
+          },
+          {
+            "name": "Calcium Carbonate",
+            "dose": "500 mg",
+            "instruction": "with food, at least 4 hours after your thyroid pill"
+          }
+        ]
+      }
+    ],
+    "as_needed": [
+      {
+        "name": "Acetaminophen",
+        "dose": "500 mg",
+        "instruction": "as needed for fever or pain"
+      }
+    ],
+    "weekly": []
+  },
+  "warning_signs": {
+    "emergency": [
+      "Chest pain or pressure",
+      "Trouble breathing while resting",
+      "Signs of a stroke: face drooping, arm weakness, slurred speech",
+      "Fainting or sudden confusion",
+      "Swollen lips, tongue or throat, or a spreading rash with trouble breathing"
+    ],
+    "call_doctor": [
+      "Fever above 38 C (100.4 F)",
+      "Vomiting or diarrhea lasting more than a day (you may not be absorbing your medicines)",
+      "You cannot get or afford one of your medicines",
+      "Any side effect that worries you"
+    ]
+  },
+  "escalations": [],
+  "plan": {
+    "summary_plain": "Hi Priya. You are going home with 4 medicines. That is 3 new, 1 you already took before. We did not find any major safety issues, but it is still worth showing this plan to your pharmacist. Use the daily timetable to stay on track, and keep the warning-signs list somewhere easy to find.",
+    "questions_for_doctor": [
+      "I was prescribed both Levothyroxine and Calcium Carbonate. Is that combination intended, and how will I be monitored?",
+      "When is my first follow-up appointment, and which blood tests do I need before it?"
+    ],
+    "notes": ""
+  }
+}

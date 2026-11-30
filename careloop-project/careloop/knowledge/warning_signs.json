@@ -1,0 +1,69 @@
+{
+  "general": {
+    "emergency": [
+      "Chest pain or pressure",
+      "Trouble breathing while resting",
+      "Signs of a stroke: face drooping, arm weakness, slurred speech",
+      "Fainting or sudden confusion",
+      "Swollen lips, tongue or throat, or a spreading rash with trouble breathing"
+    ],
+    "call_doctor": [
+      "Fever above 38 C (100.4 F)",
+      "Vomiting or diarrhea lasting more than a day (you may not be absorbing your medicines)",
+      "You cannot get or afford one of your medicines",
+      "Any side effect that worries you"
+    ]
+  },
+  "conditions": {
+    "heart failure": {
+      "emergency": ["Severe shortness of breath at rest", "Coughing up pink, frothy mucus"],
+      "call_doctor": ["Weight up more than 1 kg (2 lb) in a day or 2 kg (5 lb) in a week", "More swelling in legs or belly", "Needing more pillows to breathe at night"]
+    },
+    "atrial fibrillation": {
+      "emergency": ["Racing heartbeat with fainting or chest pain"],
+      "call_doctor": ["Heart racing or fluttering that does not settle"]
+    },
+    "diabetes": {
+      "emergency": ["Confusion or unresponsiveness with very low or very high sugar"],
+      "call_doctor": ["Blood sugar below 70 mg/dL that does not come up after treating it", "Blood sugar staying above 300 mg/dL", "Extreme thirst with frequent urination"]
+    },
+    "kidney": {
+      "emergency": [],
+      "call_doctor": ["Passing much less urine than usual", "New swelling in feet, ankles or face"]
+    },
+    "copd": {
+      "emergency": ["Lips or fingertips turning blue or grey"],
+      "call_doctor": ["More breathless than usual", "Change in colour or amount of phlegm"]
+    },
+    "hypertension": {
+      "emergency": ["Severe headache with confusion or vision changes"],
+      "call_doctor": ["Home readings repeatedly above the target your clinician gave you", "Dizziness when standing"]
+    }
+  },
+  "drug_classes": {
+    "anticoagulant": {
+      "emergency": ["Vomiting blood or passing black, tarry or bloody stools", "A hard fall or any blow to the head"],
+      "call_doctor": ["Nosebleed lasting more than 10 minutes", "Unusual bruising or bleeding gums", "Pink or brown urine"]
+    },
+    "antiplatelet": {
+      "emergency": ["Black, tarry or bloody stools"],
+      "call_doctor": ["Easy bruising or prolonged bleeding from cuts"]
+    },
+    "ace_inhibitor": {
+      "emergency": ["Swelling of lips, tongue or throat"],
+      "call_doctor": ["Persistent dry cough", "Lightheadedness when standing"]
+    },
+    "potassium_sparing_diuretic": {
+      "emergency": [],
+      "call_doctor": ["Muscle weakness, tingling, or an irregular heartbeat"]
+    },
+    "statin": {
+      "emergency": [],
+      "call_doctor": ["Unexplained muscle pain, weakness, or dark urine"]
+    },
+    "opioid": {
+      "emergency": ["Very slow or shallow breathing, or being hard to wake"],
+      "call_doctor": ["Heavy drowsiness or constipation lasting several days"]
+    }
+  }
+}
